@@ -1,3 +1,15 @@
+# 2018-04-27
+
+## Vad har jag gjort idag
+Gjort klart och fått planeringen godkänd, börjat med sidan. Fixat stasis och börjat smått med grunden.
+
+
+## Vad har du lärt dig/vad var svårt?
+Inget nytt hittils
+
+## Vad ska du göra nästa gång?
+Jag skall skriva in planeringen och fortsätta med sidan.
+
 # 2018-04-20
 
 ## Vad har jag gjort idag
