@@ -1,7 +1,7 @@
 # 2018-05-04
 
 ## Vad har jag gjort idag
-jag har börjat på headern, lagit till en komplett JS meny. Headern har en position:sticky function så att den fastnar när den når toppen av sidan.
+jag har börjat på headern, lagit till en komplett JS meny/nav. Headern har en position:sticky function så att den fastnar när den når toppen av sidan.
 
 ## Vad har du lärt dig/vad var svårt?
 Förstå sig på menyn.
