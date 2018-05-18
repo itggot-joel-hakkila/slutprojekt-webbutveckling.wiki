@@ -1,3 +1,15 @@
+# 2018-05-18
+
+## Vad har jag gjort idag
+Lagt till en banner
+
+
+## Vad har du lärt dig/vad var svårt?
+Använda bilder som bakgrund
+
+## Vad ska du göra nästa gång?
+Fortsätta med index sidan och lägga in mer innehåll.
+
 # 2018-05-04
 
 ## Vad har jag gjort idag
