@@ -1,3 +1,14 @@
+# 2018-05-25
+
+## Vad har jag gjort idag
+Lagt till en javascripy galleri
+
+## Vad har du lärt dig/vad var svårt?
+förstå sig på galleriet.
+
+## Vad ska du göra nästa gång?
+Vara klar
+
 # 2018-05-18
 
 ## Vad har jag gjort idag
